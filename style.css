@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080e20;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b142b;
+    border-bottom: 1px solid #b88e36;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #e7b94e;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #e7b94e;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 9%;
+    background:
+      radial-gradient(ellipse at 75% 50%, #244b79, transparent 55%),
+      linear-gradient(120deg, #080e20, #142a4b);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #e7b94e;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #e7b94e;
+}
+
+.description {
+    color: #c5d0e2;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #d5a83d;
+    color: #10172a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.explore-btn:hover {
+    background: #f0cb70;
+}
+
+/* Other sections */
+.about, .explore {
+    padding: 90px 10%;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.about h2, .explore h2 {
+    color: #e7b94e;
+    margin-bottom: 20px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #0b142b;
+    color: #aab5c8;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    .navbar {
+        height: 65px;
+        padding: 0 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #101d38;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 17px 25px;
+        border-bottom: 1px solid #263653;
+    }
+
+    .hero {
+        min-height: 82vh;
+        padding: 35px 24px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .about, .explore {
+        padding: 65px 25px;
+    }
+}
+/* EXPLORE INDRAVA SECTION */
+
+.explore-section {
+    padding: 90px 7%;
+    background: #080e20;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-tag {
+    color: #e7b94e;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 18px;
+}
+
+.section-heading h2 span {
+    color: #e7b94e;
+}
+
+.section-description {
+    color: #aebbd1;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.explore-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.explore-card {
+    background: #101b32;
+    border: 1px solid #263b5c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.explore-card:hover {
+    transform: translateY(-8px);
+    border-color: #d6a83b;
+    box-shadow: 0 10px 35px #153d68;
+}
+
+.card-image {
+    height: 210px;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Temporary visual backgrounds */
+
+.region-image {
+    background:
+    radial-gradient(circle at 70% 35%, #438bb0, transparent 35%),
+    linear-gradient(140deg, #163e59, #101b32);
+}
+
+.pokemon-image {
+    background:
+    radial-gradient(circle at 50% 50%, #b18b36, transparent 35%),
+    linear-gradient(140deg, #183c60, #101b32);
+}
+
+.character-image {
+    background-image: url("images/characters.jpg");
+    background-size: cover;
+    background-position: top;
+}
+
+.card-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #f0c75d;
+    background: #080e20cc;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-category {
+    color: #e7b94e;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin: 13px 0;
+}
+
+.card-content p {
+    color: #aebbd1;
+    line-height: 1.8;
+    font-size: 14px;
+    min-height: 75px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #e7b94e;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card-link:hover {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .explore-section {
+        padding: 65px 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-description {
+        font-size: 13px;
+    }
+
+    .explore-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .card-image {
+        height: 190px;
+    }
+
+    .card-content {
+        padding: 22px;
+    }
+
+    .card-content p {
+        min-height: auto;
+    }
+}
+body {
+    background: #080e20;
+    color: white;
+}

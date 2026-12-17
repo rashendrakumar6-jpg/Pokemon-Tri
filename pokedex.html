@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon TRI | Indrava Pokédex</title>
+    <link rel="stylesheet" href="pokedex.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="brand">
+        <span class="logo">TRI</span>
+        <span>POKÉMON <b>TRI</b>
+            <small>INDRAVA REGIONAL DATABASE</small>
+        </span>
+    </a>
+    <a href="index.html" class="home-link">← HOME</a>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <p class="eyebrow">WELCOME TO THE INDRAVA REGION</p>
+        <h1>INDRAVA <span>POKÉDEX</span></h1>
+        <p>Discover every Pokémon of the Indrava Region.</p>
+
+        <div class="stats">
+            <div><strong id="totalCount">37</strong><small>POKÉMON</small></div>
+            <div><strong>18</strong><small>TYPES</small></div>
+            <div><strong>01</strong><small>REGION</small></div>
+        </div>
+    </section>
+
+    <section class="tools">
+        <input id="searchInput" type="search"
+            placeholder="Search Pokémon by name or number...">
+
+        <div class="filter-row">
+            <select id="typeFilter">
+                <option value="All">All Types</option>
+            </select>
+
+            <button id="resetButton">RESET ↺</button>
+        </div>
+
+        <p id="resultCount">152 Pokémon found</p>
+    </section>
+
+    <section id="pokemonGrid" class="pokemon-grid"></section>
+
+    <div id="noResults" hidden>
+        <h2>No Pokémon Found!</h2>
+        <p>Try another name or type.</p>
+    </div>
+
+</main>
+
+<footer>
+    <strong>POKÉMON TRI</strong>
+    <p>Unofficial Fan Project | Indrava Region</p>
+</footer>
+
+<!-- POKEMON PROFILE POPUP -->
+<div id="pokemonModal" class="modal">
+    <div class="modal-box">
+        <button id="closeModal" class="close">×</button>
+
+        <div id="modalImage" class="modal-image"></div>
+
+        <div class="modal-content">
+            <p id="modalNumber" class="eyebrow"></p>
+            <h2 id="modalName"></h2>
+            <div id="modalTypes" class="type-list"></div>
+
+            <p><b>Evolution:</b> <span id="modalEvolution"></span></p>
+
+            <div id="modalDetails" class="details"></div>
+
+            <p class="note">
+                More information will be added as the regional
+                Pokédex is developed.
+            </p>
+        </div>
+    </div>
+</div>
+
+<script src="pokedex.js"></script>
+</body>
+</html>
